@@ -1,0 +1,319 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Website</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+}
+
+/* Navbar */
+
+header{
+    background:#002147;
+    padding:25px 0;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:30px 0;
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+    padding:50px 0;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+}
+
+nav ul li a:hover{
+    color:yellow;
+}
+
+/* Hero Section */
+
+.hero{
+    height:500px;
+    background:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1')
+    no-repeat center center/cover;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+}
+
+.hero-content{
+    background:rgba(0,0,0,0.6);
+    padding:30px;
+    border-radius:10px;
+}
+
+.hero-content h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero-content p{
+    font-size:20px;
+    margin-bottom:20px;
+}
+
+.btn{
+    background:yellow;
+    color:black;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.btn:hover{
+    background:orange;
+}
+
+/* About */
+
+.about{
+    background:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.about h2{
+    color:#002147;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+.about p{
+    width:80%;
+    margin:auto;
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Courses */
+
+.courses{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.courses h2{
+    color:#002147;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.course-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:280px;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card h3{
+    color:#002147;
+    margin-bottom:15px;
+}
+
+/* Contact */
+
+.contact{
+    background:#002147;
+    color:white;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:20px;
+}
+
+.contact p{
+    font-size:18px;
+    margin:10px 0;
+}
+
+/* Footer */
+
+footer{
+    background:#00152e;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+    }
+
+    .hero-content h1{
+        font-size:35px;
+    }
+
+    .about p{
+        width:100%;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+
+    <nav>
+
+        <div class="logo">&#128218 &#127891NALANDA  MAHILA COLLEGE &#127891 &#128218</div>
+        <ul>
+            <li><a href="#http://localhost:8158/Index(2).html#courses">Home</a></li>
+            <section id="about"></section>
+            <li><a href="#about">About</a></li>
+            <li><section id="courses"></section>
+              <a href="#courses">Courses</a></li>
+            <li><section id="contact"></section>  <a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- Hero Section -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+       <marquee>
+         <h1>&#127891 Welcome To Nalanda Mahila College &#127891</h1></marquee>
+
+        <p>Education For Bright Future</p>
+
+        <a href="https://suhani13-honeyy.github.io/Contect-profile/" class="btn">Apply Now</a>
+
+    </div>
+
+</section>
+
+<!-- About -->
+
+<section class="about">
+
+   <h2>About Our College &#128165</h2>
+
+    <p>
+ &#10038; nalanda mahila College provides quality education with modern classrooms,  computer labs, experienced faculty, library facilities, and campus placement opportunities for students&#10028;.Nalanda Mahila College&#128218;, is a general degree women's colleges in Biharsharif, Bihar. It is a constituent unit of Patliputra University.[1] College offers undergraduate courses in science and arts&#9997;.
+    </p>
+</section>
+
+<!-- Courses -->
+
+<section class="courses">
+
+  <h2>Our Courses &#128218</h2>
+
+    <div class="course-container">
+
+        <div class="card">
+            <h3>BCA</h3>
+            <p>Bachelor of Computer Applications</p>
+        </div>
+
+        <div class="card">
+            <h3>BBA</h3>
+            <p>Bachelor of Business Administration</p>
+        </div>
+
+        <div class="card">
+            <h3>B.Sc</h3>
+            <p>Bachelor of Science</p>
+        </div>
+        <div class="card">
+          <h3>B.A</h3>
+          <p>Bachelor of Arts</p>
+          </div>
+          <div class="card">
+            <h3>B.Com</h3>
+            <p>Bachelor of commerce</p>
+            
+          </div>
+        </div>
+    </div>
+
+</section>
+
+<!-- Contact -->
+
+<section class="contact">
+
+    <h1>Contact Us &#128172</h1>
+    <p>Email: nalanda mahila college@gmail.com</p>
+
+    <p>Phone: +91 9876543210</p>
+
+    <p>Address: bihar sharif</p>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <marquee><p>© 2026 nalanda mahila College | All Rights Reserved</p></marquee>
+
+</footer>
+
+</body>
+</html>
